@@ -1,0 +1,35 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/resources/extracted/
+!**/src/test/resources/extracted/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/resources/idea/
+!**/src/test/resources/idea/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/resources/eclipse/
+!**/src/test/resources/eclipse/
+
+### VS Code ###
+.vscode/
+
+### Others ###
+*.log
+*.zip
+*.tar.gz
+*.rar
+.DS_Store
